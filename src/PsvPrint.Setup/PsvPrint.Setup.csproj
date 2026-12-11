@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Role Condition="'$(Role)' == ''">Client</Role>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>PSV-$(Role)-Setup</AssemblyName>
+    <DefineConstants Condition="'$(Role)' == 'Host'">$(DefineConstants);HOST</DefineConstants>
+    <StartupObject>PsvPrint.Setup.SetupApp</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PsvPrint.$(Role)\PsvPrint.$(Role).csproj" />
+    <EmbeddedResource Include="..\..\artifacts\PSV-$(Role)-SetupPayload.zip" LogicalName="Payload.zip" />
+  </ItemGroup>
+</Project>

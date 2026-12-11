@@ -1,0 +1,837 @@
+[
+  {
+    "Key": "T001",
+    "Thai": "\nคิวพิมพ์ที่ผูกกับ Host นี้จะหยุดรับงานจนกว่าจะตั้งค่า Host ใหม่",
+    "English": "\nThe queue linked to this Host will stop sending jobs until you configure another Host."
+  },
+  {
+    "Key": "T002",
+    "Thai": "\nบันทึกรายละเอียด: ",
+    "English": "\nDiagnostic log: "
+  },
+  {
+    "Key": "T003",
+    "Thai": "\nออกจาก PSV ที่ tray ก่อนแล้วลองใหม่",
+    "English": "\nExit PSV from the tray menu, then try again."
+  },
+  {
+    "Key": "T004",
+    "Thai": "\nเลือกโฟลเดอร์ส่วนตัวใหม่ด้านล่างแล้วลองติดตั้งอีกครั้ง",
+    "English": "\nChoose a new personal folder below and try installing again."
+  },
+  {
+    "Key": "T005",
+    "Thai": " ขอใช้งาน Printer เปิด PSV เพื่ออนุมัติ",
+    "English": " is requesting printer access. Open PSV to approve."
+  },
+  {
+    "Key": "T006",
+    "Thai": " ยังเปิดอยู่ กรุณาออกจากโปรแกรมผ่าน tray ก่อน แล้วกดติดตั้งอีกครั้ง",
+    "English": " is still running. Exit it from the tray menu, then install again."
+  },
+  {
+    "Key": "T007",
+    "Thai": "1   ขอเชื่อมต่อในแท็บเพิ่ม Host และรออนุมัติ\n2   ตั้งค่าคิวพิมพ์สำหรับ Host ที่เลือก\n3   ใน Word หรือ Excel เลือก Printer ชื่อ PSV - ชื่อเครื่อง Host",
+    "English": "1   Request access in Add Host and wait for approval\n2   Set up the print queue for your selected Host\n3   In Word or Excel, choose PSV - Host computer name"
+  },
+  {
+    "Key": "T008",
+    "Thai": "Client ที่อนุญาต",
+    "English": "Approved Clients"
+  },
+  {
+    "Key": "T009",
+    "Thai": "Host ที่จับคู่แล้ว พร้อมสำหรับตั้งค่าคิวและส่งเอกสาร",
+    "English": "Your paired Hosts are available for queue setup and document printing."
+  },
+  {
+    "Key": "T010",
+    "Thai": "Host พร้อมรับงานจาก Client ที่จับคู่แล้ว",
+    "English": "Host is ready to receive jobs from approved Clients."
+  },
+  {
+    "Key": "T011",
+    "Thai": "Host พร้อมแล้ว เปิด PSV Client บนอีกเครื่องแล้วกดขอเชื่อมต่อ จากนั้นกลับมาเลือกคำขอและกดอนุญาต\n\nกดเสร็จสิ้นเพื่อเก็บหน้าต่างลง tray เปิดหน้าต่างได้ด้วยการดับเบิลคลิกไอคอนข้างนาฬิกา",
+    "English": "Host is ready. On the other computer, open PSV Client and request a connection. Select the request here and approve it.\n\nFinish to keep PSV running in the tray. Double-click its icon beside the clock to open it."
+  },
+  {
+    "Key": "T012",
+    "Thai": "Host ยังรับคำขอไม่ได้ (HTTP {0}) รอสักครู่แล้วลองใหม่",
+    "English": "Host cannot accept the request (HTTP {0}). Wait a moment and try again."
+  },
+  {
+    "Key": "T013",
+    "Thai": "Host รุ่นนี้ยังไม่รองรับคำขอเชื่อมต่อ กรุณาอัปเดต Host",
+    "English": "This Host version does not support connection requests. Please update Host."
+  },
+  {
+    "Key": "T014",
+    "Thai": "Printer ปลายทาง",
+    "English": "Destination printer"
+  },
+  {
+    "Key": "T015",
+    "Thai": "Relay URL ต้องขึ้นต้นด้วย https://",
+    "English": "Relay URL must start with https://"
+  },
+  {
+    "Key": "T016",
+    "Thai": "Windows ไม่สามารถเริ่มตัวช่วยตั้งค่าคิวได้.",
+    "English": "Windows could not start the queue setup helper."
+  },
+  {
+    "Key": "T017",
+    "Thai": "Windows ไม่อนุญาตให้เขียนไฟล์หรือโฟลเดอร์นี้:\n",
+    "English": "Windows does not allow writing to this file or folder:\n"
+  },
+  {
+    "Key": "T018",
+    "Thai": "{0} เครื่องรอการอนุมัติ · คำขอมีอายุ 2 นาที",
+    "English": "{0} pending · Requests expire after 2 minutes"
+  },
+  {
+    "Key": "T019",
+    "Thai": "กดขอเชื่อมต่อ แล้วให้ผู้ดูแล Host อนุญาตชื่อเครื่องของคุณ ไม่ต้องกรอกรหัส",
+    "English": "Request a connection and ask the Host administrator to approve your computer. No code needed."
+  },
+  {
+    "Key": "T020",
+    "Thai": "กดตั้งค่าคิวก่อน หากคิว PSV มีงานค้างและต้องเปลี่ยนชื่อ ให้รอให้งานเสร็จก่อน",
+    "English": "Run queue setup first. If the PSV queue needs renaming, wait for its pending jobs to finish."
+  },
+  {
+    "Key": "T021",
+    "Thai": "กำลังขอสิทธิ์ผู้ดูแลจาก Windows…",
+    "English": "Requesting administrator permission from Windows…"
+  },
+  {
+    "Key": "T022",
+    "Thai": "กำลังค้นหา Host ใน LAN…",
+    "English": "Discovering Hosts on your LAN…"
+  },
+  {
+    "Key": "T023",
+    "Thai": "กำลังตรวจสอบ Host…",
+    "English": "Verifying Host…"
+  },
+  {
+    "Key": "T024",
+    "Thai": "กำลังตั้งค่า XPS Document Writer และสร้างคิวพิมพ์…",
+    "English": "Configuring XPS Document Writer and the print queue…"
+  },
+  {
+    "Key": "T025",
+    "Thai": "กำลังติดตั้งไฟล์โปรแกรม…",
+    "English": "Installing application files…"
+  },
+  {
+    "Key": "T026",
+    "Thai": "กำลังเชื่อมต่อ Host ใน LAN…",
+    "English": "Connecting to Host on your LAN…"
+  },
+  {
+    "Key": "T027",
+    "Thai": "กำลังเชื่อมต่อ Relay ของทุก Client ที่จับคู่ไว้",
+    "English": "Connecting approved Clients to your Relay…"
+  },
+  {
+    "Key": "T028",
+    "Thai": "กำลังเชื่อมต่อ Relay…",
+    "English": "Connecting to Relay…"
+  },
+  {
+    "Key": "T029",
+    "Thai": "กำลังเตรียม Host…",
+    "English": "Preparing Host…"
+  },
+  {
+    "Key": "T030",
+    "Thai": "กำลังเริ่มบริการ…",
+    "English": "Starting service…"
+  },
+  {
+    "Key": "T031",
+    "Thai": "กิจกรรมล่าสุด",
+    "English": "Latest activity"
+  },
+  {
+    "Key": "T032",
+    "Thai": "ขออนุญาตจาก Host",
+    "English": "Request Host approval"
+  },
+  {
+    "Key": "T033",
+    "Thai": "ขอเชื่อมต่อกับ Host",
+    "English": "Request connection"
+  },
+  {
+    "Key": "T034",
+    "Thai": "ขั้นตอน 1 — เลือกที่ติดตั้ง\n\nโปรแกรมจะติดตั้งและให้ตั้งค่าการพิมพ์ในหน้าต่างนี้ ก่อนเริ่มทำงานใน tray",
+    "English": "Step 1 — Choose installation folder\n\nInstall PSV and configure printing in this window before it starts running in the tray."
+  },
+  {
+    "Key": "T035",
+    "Thai": "ขั้นตอน 2 — ตั้งค่า PSV ",
+    "English": "Step 2 — Configure PSV "
+  },
+  {
+    "Key": "T036",
+    "Thai": "ขั้นตอน {0}/{1}\n\n",
+    "English": "Step {0}/{1}\n\n"
+  },
+  {
+    "Key": "T037",
+    "Thai": "ขั้นตอน: ",
+    "English": "Step: "
+  },
+  {
+    "Key": "T038",
+    "Thai": "ข้อมูลจับคู่และการตั้งค่าเดิมจะถูกเก็บไว้ หากกำลังเปิด PSV อยู่ ให้เลือกออกจากโปรแกรมที่ tray ก่อนติดตั้ง",
+    "English": "Your existing connections and preferences will be kept. Exit any running PSV instance from its tray menu before installing."
+  },
+  {
+    "Key": "T039",
+    "Thai": "ข้อมูลยืนยันตัวตน Host",
+    "English": "Host identity details"
+  },
+  {
+    "Key": "T040",
+    "Thai": "คัดลอกไฟล์โปรแกรม",
+    "English": "Copying application files"
+  },
+  {
+    "Key": "T041",
+    "Thai": "คำขอหมดอายุหรือ Client ยกเลิกแล้ว",
+    "English": "The request expired or the Client cancelled it."
+  },
+  {
+    "Key": "T042",
+    "Thai": "คำขอเชื่อมต่อ",
+    "English": "Connection requests"
+  },
+  {
+    "Key": "T043",
+    "Thai": "คำขอเชื่อมต่อ PSV",
+    "English": "PSV connection request"
+  },
+  {
+    "Key": "T044",
+    "Thai": "คิว Windows ส่งงานไปที่ {0}",
+    "English": "Windows print jobs are routed to {0}"
+  },
+  {
+    "Key": "T045",
+    "Thai": "ค้นหาเครื่องใกล้คุณ",
+    "English": "Find a nearby Host"
+  },
+  {
+    "Key": "T046",
+    "Thai": "จัดการ Host และส่งเอกสารไปยัง Printer ได้จากที่เดียว",
+    "English": "Manage Hosts and send documents to your printer from one place."
+  },
+  {
+    "Key": "T047",
+    "Thai": "จัดการเครื่องที่จับคู่",
+    "English": "Manage approved computers"
+  },
+  {
+    "Key": "T048",
+    "Thai": "จับคู่ Client สำเร็จแล้ว",
+    "English": "Client connected successfully."
+  },
+  {
+    "Key": "T049",
+    "Thai": "จับคู่ Host เลือกเครื่องที่จับคู่แล้ว จากนั้นกดตั้งค่าคิวพิมพ์อัตโนมัติ ชื่อคิวจะเป็น PSV - ชื่อ Host",
+    "English": "Connect to a Host, select it, then run automatic queue setup. The queue will be named PSV - Host computer name."
+  },
+  {
+    "Key": "T050",
+    "Thai": "จับคู่กับ {0} สำเร็จแล้ว",
+    "English": "Connected to {0} successfully."
+  },
+  {
+    "Key": "T051",
+    "Thai": "จับคู่และเลือก Host ก่อน",
+    "English": "Connect to and select a Host first."
+  },
+  {
+    "Key": "T052",
+    "Thai": "จับคู่และเลือก Host ก่อนตั้งชื่อคิวพิมพ์",
+    "English": "Connect to and select a Host before naming the print queue."
+  },
+  {
+    "Key": "T053",
+    "Thai": "จับคู่และเลือก Host แล้วกดตั้งค่าคิวพิมพ์ให้สำเร็จก่อน",
+    "English": "Connect to a Host and complete queue setup first."
+  },
+  {
+    "Key": "T054",
+    "Thai": "ตรวจชื่อเครื่องและ IP ให้เป็นเครื่องที่คุณต้องการอนุญาต ชื่อเครื่องเป็นข้อมูลที่ Client แจ้งมา",
+    "English": "Check the computer name and IP before approving. The computer name is supplied by the Client."
+  },
+  {
+    "Key": "T055",
+    "Thai": "ตรวจสอบ TLS และข้อมูล Host",
+    "English": "Verifying TLS and Host identity"
+  },
+  {
+    "Key": "T056",
+    "Thai": "ตัวช่วยตั้งค่า…",
+    "English": "Setup wizard…"
+  },
+  {
+    "Key": "T057",
+    "Thai": "ตั้งค่า PSV ",
+    "English": "Configure PSV "
+  },
+  {
+    "Key": "T058",
+    "Thai": "ตั้งค่า Startup ไม่สำเร็จ",
+    "English": "Could not update Windows startup"
+  },
+  {
+    "Key": "T059",
+    "Thai": "ตั้งค่าคิว {0} แล้ว งานจากคิวนี้จะส่งไป {1}; เปิด Client ค้างไว้ระหว่างพิมพ์.",
+    "English": "Queue {0} is ready and routes jobs to {1}. Keep Client running while printing."
+  },
+  {
+    "Key": "T060",
+    "Thai": "ตั้งค่าคิวตามชื่อ Host",
+    "English": "Set up Host-named queue"
+  },
+  {
+    "Key": "T061",
+    "Thai": "ตั้งค่าคิวพิมพ์อัตโนมัติ",
+    "English": "Set up print queue"
+  },
+  {
+    "Key": "T062",
+    "Thai": "ตั้งค่าคิวไม่สำเร็จ (รหัส {0}). ดูบันทึกใน C:\\ProgramData\\PsvRemotePrint.",
+    "English": "Queue setup failed (code {0}). See logs in C:\\ProgramData\\PsvRemotePrint."
+  },
+  {
+    "Key": "T063",
+    "Thai": "ติดตั้งหรือเปลี่ยนชื่อคิวเป็น PSV - ชื่อเครื่อง Host ที่เลือก Windows จะขอสิทธิ์ผู้ดูแล\n\nหลังตั้งค่า เลือกชื่อคิวนี้ใน Word หรือ Excel ได้เลย งานจากคิวจะส่งไปยัง Host ที่ตั้งค่าไว้",
+    "English": "Create or rename the queue to PSV - selected Host name. Windows will request administrator permission.\n\nThen choose this queue in Word or Excel. Its jobs will go to the configured Host."
+  },
+  {
+    "Key": "T064",
+    "Thai": "ติดตั้งและตั้งค่า →",
+    "English": "Install and configure →"
+  },
+  {
+    "Key": "T065",
+    "Thai": "ถัดไป →",
+    "English": "Next →"
+  },
+  {
+    "Key": "T066",
+    "Thai": "ทำงานต่อได้ใน tray",
+    "English": "Keeps working in the tray"
+  },
+  {
+    "Key": "T067",
+    "Thai": "ทำงานอยู่ใน tray ดับเบิลคลิกไอคอนเพื่อเปิด หรือคลิกขวาเพื่อออกจากโปรแกรม",
+    "English": "Running in the tray. Double-click the icon to open PSV, or right-click to exit."
+  },
+  {
+    "Key": "T068",
+    "Thai": "นอกเครือข่าย",
+    "English": "Remote access"
+  },
+  {
+    "Key": "T069",
+    "Thai": "บันทึก Relay URL แล้ว",
+    "English": "Relay URL saved."
+  },
+  {
+    "Key": "T070",
+    "Thai": "บันทึก Relay ให้ Host นี้",
+    "English": "Save Relay for this Host"
+  },
+  {
+    "Key": "T071",
+    "Thai": "บันทึกการยกเลิกไม่สำเร็จ: {0}",
+    "English": "Could not save connection removal: {0}"
+  },
+  {
+    "Key": "T072",
+    "Thai": "บันทึกการอนุมัติไม่สำเร็จ: ",
+    "English": "Could not save approval: "
+  },
+  {
+    "Key": "T073",
+    "Thai": "บันทึกค่า Relay แล้ว",
+    "English": "Relay settings saved."
+  },
+  {
+    "Key": "T074",
+    "Thai": "บันทึกและเชื่อมต่อ Relay",
+    "English": "Save and connect Relay"
+  },
+  {
+    "Key": "T075",
+    "Thai": "ปฏิเสธ",
+    "English": "Reject"
+  },
+  {
+    "Key": "T076",
+    "Thai": "ปฏิเสธ {0} แล้ว",
+    "English": "Rejected {0}."
+  },
+  {
+    "Key": "T077",
+    "Thai": "ปิด Setup? โปรแกรมติดตั้งแล้ว แต่ยังตั้งค่าไม่ครบ",
+    "English": "Close Setup? Files are installed, but configuration is not complete."
+  },
+  {
+    "Key": "T078",
+    "Thai": "ปิดการเชื่อมต่อ Relay แล้ว",
+    "English": "Relay disconnected."
+  },
+  {
+    "Key": "T079",
+    "Thai": "ปิดหน้าต่างนี้ได้ โปรแกรมจะรับงานพิมพ์ต่อใน tray",
+    "English": "You can close this window. PSV will keep receiving jobs in the tray."
+  },
+  {
+    "Key": "T080",
+    "Thai": "พร้อมรับงานผ่าน tray",
+    "English": "Ready to print from the tray"
+  },
+  {
+    "Key": "T081",
+    "Thai": "พร้อมแล้ว กดถัดไปเพื่อดำเนินการต่อ",
+    "English": "Ready. Select Next to continue."
+  },
+  {
+    "Key": "T082",
+    "Thai": "พิมพ์จากเครื่องคุณ",
+    "English": "Print from your computer"
+  },
+  {
+    "Key": "T083",
+    "Thai": "พิมพ์จากแอปที่คุณใช้อยู่",
+    "English": "Print from the apps you use"
+  },
+  {
+    "Key": "T084",
+    "Thai": "พิมพ์ไฟล์",
+    "English": "Print a file"
+  },
+  {
+    "Key": "T085",
+    "Thai": "พื้นที่พิมพ์ของคุณ",
+    "English": "Your print workspace"
+  },
+  {
+    "Key": "T086",
+    "Thai": "ภาพรวม",
+    "English": "Overview"
+  },
+  {
+    "Key": "T087",
+    "Thai": "มี {0} คำขอเชื่อมต่อรออนุมัติ",
+    "English": "{0} connection requests awaiting approval"
+  },
+  {
+    "Key": "T088",
+    "Thai": "ยกเลิกการจับคู่ Host",
+    "English": "Disconnect Host"
+  },
+  {
+    "Key": "T089",
+    "Thai": "ยกเลิกการจับคู่ {0} บน Client นี้แล้ว",
+    "English": "Disconnected {0} on this Client."
+  },
+  {
+    "Key": "T090",
+    "Thai": "ยกเลิกการจับคู่กับ {0} บน Client เครื่องนี้?",
+    "English": "Disconnect {0} from this Client?"
+  },
+  {
+    "Key": "T091",
+    "Thai": "ยกเลิกคำขอ",
+    "English": "Cancel request"
+  },
+  {
+    "Key": "T092",
+    "Thai": "ยกเลิกคำขอเชื่อมต่อแล้ว หรือการเชื่อมต่อหมดเวลา",
+    "English": "Connection request cancelled or timed out."
+  },
+  {
+    "Key": "T093",
+    "Thai": "ยกเลิกสิทธิ์ Client ที่เลือก",
+    "English": "Revoke selected Client"
+  },
+  {
+    "Key": "T094",
+    "Thai": "ยกเลิกสิทธิ์ {0} แล้ว",
+    "English": "Revoked access for {0}."
+  },
+  {
+    "Key": "T095",
+    "Thai": "ยกเลิกหน้าต่าง UAC แล้ว ยังไม่ได้ตั้งค่าคิว.",
+    "English": "UAC was cancelled. Queue setup has not completed."
+  },
+  {
+    "Key": "T096",
+    "Thai": "ยังไม่มีคำขอเชื่อมต่อ",
+    "English": "No pending connection requests"
+  },
+  {
+    "Key": "T097",
+    "Thai": "ยังไม่ได้ผูกคิวพิมพ์กับ Host",
+    "English": "No Host is linked to the print queue yet."
+  },
+  {
+    "Key": "T098",
+    "Thai": "ยังไม่ได้ผูกคิวพิมพ์กับ Host — เลือกเครื่องแล้วตั้งค่าคิวก่อนพิมพ์",
+    "English": "No Host is linked to the queue. Select a Host and run queue setup before printing."
+  },
+  {
+    "Key": "T099",
+    "Thai": "ยังไม่ได้เลือกไฟล์",
+    "English": "No file selected"
+  },
+  {
+    "Key": "T100",
+    "Thai": "รอ Host อนุมัติ",
+    "English": "Waiting for Host approval"
+  },
+  {
+    "Key": "T101",
+    "Thai": "ระบุโฟลเดอร์ติดตั้งเป็นพาธเต็ม",
+    "English": "Enter a full installation folder path."
+  },
+  {
+    "Key": "T102",
+    "Thai": "ศูนย์กลางการพิมพ์",
+    "English": "Your print hub"
+  },
+  {
+    "Key": "T103",
+    "Thai": "สถานะการเชื่อมต่อ",
+    "English": "Connection status"
+  },
+  {
+    "Key": "T104",
+    "Thai": "สำหรับส่งงานนอก LAN กำหนด URL เดียวกับ Host ที่เลือกในหน้าอุปกรณ์ของฉัน",
+    "English": "For printing outside your LAN, use the same Relay URL as the Host selected in My devices."
+  },
+  {
+    "Key": "T105",
+    "Thai": "สูงสุด 100 MiB · ใช้การตั้งค่าเอกสารและ Printer ของ Host",
+    "English": "Up to 100 MiB · Uses document settings and Host printer defaults"
+  },
+  {
+    "Key": "T106",
+    "Thai": "ส่งคำขอถึง {0} แล้ว รอผู้ดูแล Host กดอนุญาต (ไม่เกิน 2 นาที)",
+    "English": "Request sent to {0}. Waiting for Host approval (up to 2 minutes)."
+  },
+  {
+    "Key": "T107",
+    "Thai": "ส่งงานพิมพ์จากนอก LAN ด้วย Relay ของคุณ กำหนด HTTPS URL เดียวกันทั้ง Host และ Client",
+    "English": "Receive jobs outside your LAN through your Relay. Use the same HTTPS URL on Host and Client."
+  },
+  {
+    "Key": "T108",
+    "Thai": "ส่งผ่าน Relay",
+    "English": "Send via Relay"
+  },
+  {
+    "Key": "T109",
+    "Thai": "ส่งพิมพ์ผ่าน LAN",
+    "English": "Print over LAN"
+  },
+  {
+    "Key": "T110",
+    "Thai": "ส่งเอกสาร XPS",
+    "English": "Send an XPS document"
+  },
+  {
+    "Key": "T111",
+    "Thai": "อนุญาต {0} แล้ว",
+    "English": "Approved {0}."
+  },
+  {
+    "Key": "T112",
+    "Thai": "อนุญาตเชื่อมต่อ",
+    "English": "Approve connection"
+  },
+  {
+    "Key": "T113",
+    "Thai": "ออกจากโปรแกรม",
+    "English": "Exit application"
+  },
+  {
+    "Key": "T114",
+    "Thai": "ออนไลน์",
+    "English": "Online"
+  },
+  {
+    "Key": "T115",
+    "Thai": "ออนไลน์บน LAN · HTTPS port {0}",
+    "English": "Online on LAN · HTTPS port {0}"
+  },
+  {
+    "Key": "T116",
+    "Thai": "อุปกรณ์ของฉัน",
+    "English": "My devices"
+  },
+  {
+    "Key": "T117",
+    "Thai": "เฉพาะ Client ที่จับคู่ไว้เท่านั้นที่ส่งเอกสารมาพิมพ์ได้",
+    "English": "Only approved Clients can send documents to this Host."
+  },
+  {
+    "Key": "T118",
+    "Thai": "เชื่อม Printer ของคุณ",
+    "English": "Connect your printer"
+  },
+  {
+    "Key": "T119",
+    "Thai": "เชื่อมต่อ แล้วพิมพ์ได้เลย",
+    "English": "Connect. Print. Done."
+  },
+  {
+    "Key": "T120",
+    "Thai": "เชื่อมต่อผ่าน Relay",
+    "English": "Connect through Relay"
+  },
+  {
+    "Key": "T121",
+    "Thai": "เตรียมติดตั้ง",
+    "English": "Preparing installation"
+  },
+  {
+    "Key": "T122",
+    "Thai": "เปิด Host และให้ทั้งสองเครื่องอยู่ใน LAN เดียวกัน",
+    "English": "Open Host and connect both computers to the same LAN."
+  },
+  {
+    "Key": "T123",
+    "Thai": "เปิด PSV ",
+    "English": "Open PSV "
+  },
+  {
+    "Key": "T124",
+    "Thai": "เปิด PSV อัตโนมัติเมื่อเข้า Windows",
+    "English": "Start PSV automatically when I sign in to Windows"
+  },
+  {
+    "Key": "T125",
+    "Thai": "เปิด XPS Document Writer แล้ว Windows ต้องรีสตาร์ตก่อน จากนั้นกดปุ่มตั้งค่าอีกครั้ง.",
+    "English": "XPS Document Writer is enabled. Restart Windows, then run queue setup again."
+  },
+  {
+    "Key": "T126",
+    "Thai": "เปิดข้อมูลตั้งค่า ",
+    "English": "Opening configuration for "
+  },
+  {
+    "Key": "T127",
+    "Thai": "เปิดพร้อม Windows",
+    "English": "Start with Windows"
+  },
+  {
+    "Key": "T128",
+    "Thai": "เปิดหน้าจอจับคู่ Host",
+    "English": "Open Host connection screen"
+  },
+  {
+    "Key": "T129",
+    "Thai": "เปิดอัตโนมัติเมื่อเข้า Windows",
+    "English": "Start automatically when I sign in to Windows"
+  },
+  {
+    "Key": "T130",
+    "Thai": "เพิ่ม Host",
+    "English": "Add Host"
+  },
+  {
+    "Key": "T131",
+    "Thai": "เริ่มค้นหา Host ไม่สำเร็จ: {0}",
+    "English": "Could not start Host discovery: {0}"
+  },
+  {
+    "Key": "T132",
+    "Thai": "เริ่มตั้งค่าคิวไม่สำเร็จ: {0}",
+    "English": "Could not start queue setup: {0}"
+  },
+  {
+    "Key": "T133",
+    "Thai": "เริ่มบริการไม่สำเร็จ",
+    "English": "Could not start service"
+  },
+  {
+    "Key": "T134",
+    "Thai": "เลือก Client ที่ต้องการยกเลิกก่อน",
+    "English": "Select a Client to revoke first."
+  },
+  {
+    "Key": "T135",
+    "Thai": "เลือก Host ที่จับคู่แล้วก่อน",
+    "English": "Select an approved Host first."
+  },
+  {
+    "Key": "T136",
+    "Thai": "เลือก Host ที่ต้องการยกเลิกการจับคู่ก่อน",
+    "English": "Select the Host you want to disconnect."
+  },
+  {
+    "Key": "T137",
+    "Thai": "เลือก Host ที่พบใน LAN ก่อน",
+    "English": "Select a Host discovered on your LAN first."
+  },
+  {
+    "Key": "T138",
+    "Thai": "เลือก Host ที่พบใน LAN แล้วกดขอเชื่อมต่อ รอ Host กดอนุญาต จากนั้นกลับมากดถัดไป",
+    "English": "Select a Host on your LAN and request a connection. Wait for Host approval, then return and select Next."
+  },
+  {
+    "Key": "T139",
+    "Thai": "เลือก Host เพื่อดู fingerprint",
+    "English": "Select a Host to view its fingerprint."
+  },
+  {
+    "Key": "T140",
+    "Thai": "เลือก Host ในหน้าอุปกรณ์ของฉัน แล้วเลือกไฟล์ที่ต้องการส่งพิมพ์",
+    "English": "Select a Host in My devices, then choose a document to print."
+  },
+  {
+    "Key": "T141",
+    "Thai": "เลือก Printer / ดูสถานะ Host",
+    "English": "Choose printer / Host status"
+  },
+  {
+    "Key": "T142",
+    "Thai": "เลือก Printer จริง ตรวจให้ Host ออนไลน์ แล้วกดเสร็จสิ้น",
+    "English": "Select a physical printer, check that Host is online, then finish."
+  },
+  {
+    "Key": "T143",
+    "Thai": "เลือก Printer จริงที่ต้องการให้ Client ส่งงานมาพิมพ์จากหน้าต่าง Host แล้วกลับมากดถัดไป",
+    "English": "Choose the physical printer in the Host window, then return here and select Next."
+  },
+  {
+    "Key": "T144",
+    "Thai": "เลือก Printer จับคู่เครื่อง และพร้อมรับเอกสาร",
+    "English": "Choose a printer, approve computers, and receive documents."
+  },
+  {
+    "Key": "T145",
+    "Thai": "เลือก Printer ที่ติดตั้งบนเครื่องนี้",
+    "English": "Choose a printer installed on this computer."
+  },
+  {
+    "Key": "T146",
+    "Thai": "เลือก Printer และรอให้ Host ออนไลน์ก่อน",
+    "English": "Select a printer and wait for Host to come online."
+  },
+  {
+    "Key": "T147",
+    "Thai": "เลือก Printer และรอให้สถานะ Host ออนไลน์ก่อน",
+    "English": "Select a printer and wait for the Host status to show Online."
+  },
+  {
+    "Key": "T148",
+    "Thai": "เลือก Printer: {0}",
+    "English": "Selected printer: {0}"
+  },
+  {
+    "Key": "T149",
+    "Thai": "เลือกคำขอเชื่อมต่อก่อน",
+    "English": "Select a connection request first."
+  },
+  {
+    "Key": "T150",
+    "Thai": "เลือกปลายทางของคุณ",
+    "English": "Choose your destination"
+  },
+  {
+    "Key": "T151",
+    "Thai": "เลือกเครื่องที่จับคู่แล้วก่อนบันทึก Relay",
+    "English": "Select an approved Host before saving its Relay URL."
+  },
+  {
+    "Key": "T152",
+    "Thai": "เลือกเอกสาร XPS",
+    "English": "Choose an XPS document"
+  },
+  {
+    "Key": "T153",
+    "Thai": "เลือกโฟลเดอร์ติดตั้ง PSV ",
+    "English": "Choose PSV installation folder: "
+  },
+  {
+    "Key": "T154",
+    "Thai": "เลือกโฟลเดอร์ส่วนตัวใหม่แล้ว กดติดตั้งอีกครั้ง",
+    "English": "New personal folder selected. Select Install to try again."
+  },
+  {
+    "Key": "T155",
+    "Thai": "เลือกโฟลเดอร์…",
+    "English": "Browse…"
+  },
+  {
+    "Key": "T156",
+    "Thai": "เลือกไฟล์ XPS ก่อนส่งพิมพ์",
+    "English": "Select an XPS file before printing."
+  },
+  {
+    "Key": "T157",
+    "Thai": "เลือกไฟล์ XPS…",
+    "English": "Choose XPS file…"
+  },
+  {
+    "Key": "T158",
+    "Thai": "เสร็จสิ้น — ทำงานใน tray",
+    "English": "Finish — run in tray"
+  },
+  {
+    "Key": "T159",
+    "Thai": "เสร็จสิ้น — เริ่มทำงานใน tray",
+    "English": "Finish — start in tray"
+  },
+  {
+    "Key": "T160",
+    "Thai": "เอกสารของคุณ",
+    "English": "Your document"
+  },
+  {
+    "Key": "T161",
+    "Thai": "แสดงคำขอเชื่อมต่อ",
+    "English": "Show connection requests"
+  },
+  {
+    "Key": "T162",
+    "Thai": "โฟลเดอร์ติดตั้ง",
+    "English": "Installation folder"
+  },
+  {
+    "Key": "T163",
+    "Thai": "ใช้โฟลเดอร์ส่วนตัวใหม่",
+    "English": "Use a new personal folder"
+  },
+  {
+    "Key": "T164",
+    "Thai": "ให้ Client เลือกเครื่องนี้แล้วกดขอเชื่อมต่อ คุณเป็นคนเลือกว่าจะอนุญาตเครื่องไหน",
+    "English": "Ask Client to select this Host and request a connection. You choose which computers to approve."
+  },
+  {
+    "Key": "T165",
+    "Thai": "ไฟล์ติดตั้งถูกใช้งานหรือเขียนไม่ได้: ",
+    "English": "Installation file is in use or not writable: "
+  },
+  {
+    "Key": "T166",
+    "Thai": "ไม่พบสคริปต์ตั้งค่าคิว: {0}",
+    "English": "Queue setup script not found: {0}"
+  },
+  {
+    "Key": "T167",
+    "Thai": "← ย้อนกลับ",
+    "English": "← Back"
+  }
+]

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PsvPrint.Client/PsvPrint.Client.csproj" />
+    <Project Path="src/PsvPrint.Host/PsvPrint.Host.csproj" />
+    <Project Path="src/PsvPrint.Protocol/PsvPrint.Protocol.csproj" />
+    <Project Path="src/PsvPrint.Relay/PsvPrint.Relay.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,167 @@
+T001|\nThe queue linked to this Host will stop sending jobs until you configure another Host.
+T002|\nDiagnostic log: 
+T003|\nExit PSV from the tray menu, then try again.
+T004|\nChoose a new personal folder below and try installing again.
+T005| is requesting printer access. Open PSV to approve.
+T006| is still running. Exit it from the tray menu, then install again.
+T007|1   Request access in Add Host and wait for approval\n2   Set up the print queue for your selected Host\n3   In Word or Excel, choose PSV - Host computer name
+T008|Approved Clients
+T009|Your paired Hosts are available for queue setup and document printing.
+T010|Host is ready to receive jobs from approved Clients.
+T011|Host is ready. On the other computer, open PSV Client and request a connection. Select the request here and approve it.\n\nFinish to keep PSV running in the tray. Double-click its icon beside the clock to open it.
+T012|Host cannot accept the request (HTTP {0}). Wait a moment and try again.
+T013|This Host version does not support connection requests. Please update Host.
+T014|Destination printer
+T015|Relay URL must start with https://
+T016|Windows could not start the queue setup helper.
+T017|Windows does not allow writing to this file or folder:\n
+T018|{0} pending · Requests expire after 2 minutes
+T019|Request a connection and ask the Host administrator to approve your computer. No code needed.
+T020|Run queue setup first. If the PSV queue needs renaming, wait for its pending jobs to finish.
+T021|Requesting administrator permission from Windows…
+T022|Discovering Hosts on your LAN…
+T023|Verifying Host…
+T024|Configuring XPS Document Writer and the print queue…
+T025|Installing application files…
+T026|Connecting to Host on your LAN…
+T027|Connecting approved Clients to your Relay…
+T028|Connecting to Relay…
+T029|Preparing Host…
+T030|Starting service…
+T031|Latest activity
+T032|Request Host approval
+T033|Request connection
+T034|Step 1 — Choose installation folder\n\nInstall PSV and configure printing in this window before it starts running in the tray.
+T035|Step 2 — Configure PSV 
+T036|Step {0}/{1}\n\n
+T037|Step: 
+T038|Your existing connections and preferences will be kept. Exit any running PSV instance from its tray menu before installing.
+T039|Host identity details
+T040|Copying application files
+T041|The request expired or the Client cancelled it.
+T042|Connection requests
+T043|PSV connection request
+T044|Windows print jobs are routed to {0}
+T045|Find a nearby Host
+T046|Manage Hosts and send documents to your printer from one place.
+T047|Manage approved computers
+T048|Client connected successfully.
+T049|Connect to a Host, select it, then run automatic queue setup. The queue will be named PSV - Host computer name.
+T050|Connected to {0} successfully.
+T051|Connect to and select a Host first.
+T052|Connect to and select a Host before naming the print queue.
+T053|Connect to a Host and complete queue setup first.
+T054|Check the computer name and IP before approving. The computer name is supplied by the Client.
+T055|Verifying TLS and Host identity
+T056|Setup wizard…
+T057|Configure PSV 
+T058|Could not update Windows startup
+T059|Queue {0} is ready and routes jobs to {1}. Keep Client running while printing.
+T060|Set up Host-named queue
+T061|Set up print queue
+T062|Queue setup failed (code {0}). See logs in C:\ProgramData\PsvRemotePrint.
+T063|Create or rename the queue to PSV - selected Host name. Windows will request administrator permission.\n\nThen choose this queue in Word or Excel. Its jobs will go to the configured Host.
+T064|Install and configure →
+T065|Next →
+T066|Keeps working in the tray
+T067|Running in the tray. Double-click the icon to open PSV, or right-click to exit.
+T068|Remote access
+T069|Relay URL saved.
+T070|Save Relay for this Host
+T071|Could not save connection removal: {0}
+T072|Could not save approval: 
+T073|Relay settings saved.
+T074|Save and connect Relay
+T075|Reject
+T076|Rejected {0}.
+T077|Close Setup? Files are installed, but configuration is not complete.
+T078|Relay disconnected.
+T079|You can close this window. PSV will keep receiving jobs in the tray.
+T080|Ready to print from the tray
+T081|Ready. Select Next to continue.
+T082|Print from your computer
+T083|Print from the apps you use
+T084|Print a file
+T085|Your print workspace
+T086|Overview
+T087|{0} connection requests awaiting approval
+T088|Disconnect Host
+T089|Disconnected {0} on this Client.
+T090|Disconnect {0} from this Client?
+T091|Cancel request
+T092|Connection request cancelled or timed out.
+T093|Revoke selected Client
+T094|Revoked access for {0}.
+T095|UAC was cancelled. Queue setup has not completed.
+T096|No pending connection requests
+T097|No Host is linked to the print queue yet.
+T098|No Host is linked to the queue. Select a Host and run queue setup before printing.
+T099|No file selected
+T100|Waiting for Host approval
+T101|Enter a full installation folder path.
+T102|Your print hub
+T103|Connection status
+T104|For printing outside your LAN, use the same Relay URL as the Host selected in My devices.
+T105|Up to 100 MiB · Uses document settings and Host printer defaults
+T106|Request sent to {0}. Waiting for Host approval (up to 2 minutes).
+T107|Receive jobs outside your LAN through your Relay. Use the same HTTPS URL on Host and Client.
+T108|Send via Relay
+T109|Print over LAN
+T110|Send an XPS document
+T111|Approved {0}.
+T112|Approve connection
+T113|Exit application
+T114|Online
+T115|Online on LAN · HTTPS port {0}
+T116|My devices
+T117|Only approved Clients can send documents to this Host.
+T118|Connect your printer
+T119|Connect. Print. Done.
+T120|Connect through Relay
+T121|Preparing installation
+T122|Open Host and connect both computers to the same LAN.
+T123|Open PSV 
+T124|Start PSV automatically when I sign in to Windows
+T125|XPS Document Writer is enabled. Restart Windows, then run queue setup again.
+T126|Opening configuration for 
+T127|Start with Windows
+T128|Open Host connection screen
+T129|Start automatically when I sign in to Windows
+T130|Add Host
+T131|Could not start Host discovery: {0}
+T132|Could not start queue setup: {0}
+T133|Could not start service
+T134|Select a Client to revoke first.
+T135|Select an approved Host first.
+T136|Select the Host you want to disconnect.
+T137|Select a Host discovered on your LAN first.
+T138|Select a Host on your LAN and request a connection. Wait for Host approval, then return and select Next.
+T139|Select a Host to view its fingerprint.
+T140|Select a Host in My devices, then choose a document to print.
+T141|Choose printer / Host status
+T142|Select a physical printer, check that Host is online, then finish.
+T143|Choose the physical printer in the Host window, then return here and select Next.
+T144|Choose a printer, approve computers, and receive documents.
+T145|Choose a printer installed on this computer.
+T146|Select a printer and wait for Host to come online.
+T147|Select a printer and wait for the Host status to show Online.
+T148|Selected printer: {0}
+T149|Select a connection request first.
+T150|Choose your destination
+T151|Select an approved Host before saving its Relay URL.
+T152|Choose an XPS document
+T153|Choose PSV installation folder: 
+T154|New personal folder selected. Select Install to try again.
+T155|Browse…
+T156|Select an XPS file before printing.
+T157|Choose XPS file…
+T158|Finish — run in tray
+T159|Finish — start in tray
+T160|Your document
+T161|Show connection requests
+T162|Installation folder
+T163|Use a new personal folder
+T164|Ask Client to select this Host and request a connection. You choose which computers to approve.
+T165|Installation file is in use or not writable: 
+T166|Queue setup script not found: {0}
+T167|← Back

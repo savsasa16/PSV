@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\PsvPrint.Protocol\PsvPrint.Protocol.csproj" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Haukcode.Mdns" Version="1.1.24" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF><UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="native\PsvPrint.XpsConvert.exe" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="PsvPrint.XpsConvert.exe" />
+  </ItemGroup>
+
+<ItemGroup><Compile Include="..\Desktop\DesktopApp.cs" Link="DesktopApp.cs" /><Compile Include="..\Desktop\DesktopTheme.cs" Link="DesktopTheme.cs" /><Compile Include="..\Desktop\UiLanguage.cs" Link="UiLanguage.cs" /><EmbeddedResource Include="..\Desktop\Strings.json" LogicalName="PsvPrint.Strings.json" /><Using Remove="System.Windows.Forms" /><Using Remove="System.Drawing" /></ItemGroup><ItemGroup><ApplicationDefinition Remove="App.xaml" /></ItemGroup></Project>
+
+
+
+
