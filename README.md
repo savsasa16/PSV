@@ -62,6 +62,15 @@ Current installer builds target Windows x64. Self-contained installers do not re
 
 ## Install and print on a LAN
 
+### Download installers
+
+Download the **Windows x64 installers** from [GitHub Releases](https://github.com/savsasa16/PSV/releases):
+
+- [PSV Host Setup](https://github.com/savsasa16/PSV/releases/download/v0.1.0-preview.1/PSV-Host-Setup.exe) — install on the computer connected to the physical printer.
+- [PSV Client Setup](https://github.com/savsasa16/PSV/releases/download/v0.1.0-preview.1/PSV-Client-Setup.exe) — install on computers that send print jobs.
+
+The first release is **v0.1.0-preview.1**, an experimental prerelease. Installers include the .NET runtime and are unsigned; Windows may display a publisher or SmartScreen warning. Read the release notes and current limitations before testing. GitHub's automatic source archives are not the installers.
+
 The installer build script produces:
 
 ```text
@@ -69,7 +78,7 @@ artifacts/PSV-Host-Setup.exe
 artifacts/PSV-Client-Setup.exe
 ```
 
-The `artifacts/` directory is ignored by Git. Generate these files using the build instructions below; a normal source clone does not include them.
+The `artifacts/` directory is ignored by Git. Download installers from Releases or generate them using the build instructions below; a normal source clone does not include them.
 
 ### 1. Set up the Host
 

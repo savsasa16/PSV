@@ -24,4 +24,6 @@ The apps use .NET, ASP.NET Core, WPF, and Windows Forms. The development-only lo
 
 Preserve the license and third-party notice files included with runtime distributions when packaging self-contained applications. This document does not replace those distribution-specific notices.
 
+The `licenses/` directory includes license/notice files from the Windows x64 .NET and ASP.NET Core runtime packages version 10.0.12, the Windows Desktop runtime license, and additional WPF/Windows Forms notices from their v10.0.0 source tags. Refresh these files when updating the packaged runtime. The installer build script copies this directory, PSV's license, and this notice file into each application payload.
+
 Microsoft XPS Document Writer, Windows Print Spooler, Windows XPS Object Model, and printer vendor drivers are separately supplied Windows or vendor components. PSV's MIT license does not relicense them.
